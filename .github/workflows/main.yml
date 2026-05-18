@@ -3,12 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       server_name:
-        description: '区服名称-必须（必须是英文字母！例如 Bilibili，台服和外服请使用XAPK AzurLane JMBQ Build Work）'
+        description: 'bilibili'
         required: true
         type: string
         default: ''
       download_url:
-        description: 'APK下载链接（只能填入直链，最好使用国外云盘的直链，例如Google云盘）'
+        description: 'https://tmp-hd105.vx-cdn.com/file-6a0a77914fde9-6a0a77efb970b/blhx_9.7.10_0407_20260422_115059_a875e.apk'
         required: true
         type: string
         default: ''
